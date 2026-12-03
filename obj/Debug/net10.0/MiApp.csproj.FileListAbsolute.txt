@@ -1,0 +1,14 @@
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\bin\Debug\net10.0\MiApp.exe
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\bin\Debug\net10.0\MiApp.deps.json
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\bin\Debug\net10.0\MiApp.runtimeconfig.json
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\bin\Debug\net10.0\MiApp.dll
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\bin\Debug\net10.0\MiApp.pdb
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.AssemblyInfoInputs.cache
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.AssemblyInfo.cs
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.csproj.CoreCompileInputs.cache
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.dll
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\refint\MiApp.dll
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.pdb
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\MiApp.genruntimeconfig.cache
+C:\Users\aries\OneDrive\Desktop\BD\MiApp\obj\Debug\net10.0\ref\MiApp.dll
